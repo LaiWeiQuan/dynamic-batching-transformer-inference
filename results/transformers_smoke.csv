@@ -1,0 +1,2 @@
+request_id,policy,backend,model,clients,arrival_rate,prompt_len,max_new_tokens,latency_ms,queue_wait_ms,inference_time_ms,batch_size,generated_tokens,gpu_memory_mb,gpu_utilization_pct
+99005822730742af8f48e62ab03cda4c,none,transformers,distilgpt2,1,1.0,4,1,17904.69702600967,17656.38774500985,248.30928099981975,1,1,322.58642578125,

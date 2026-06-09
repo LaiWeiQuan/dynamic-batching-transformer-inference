@@ -1,0 +1,23 @@
+[
+  {
+    "requests": 1,
+    "throughput_rps": 0.055850838376402784,
+    "tokens_per_sec": 0.055850838376402784,
+    "avg_latency_ms": 17904.69702600967,
+    "p95_latency_ms": 17904.69702600967,
+    "avg_batch_size": 1.0,
+    "max_gpu_memory_mb": 322.58642578125,
+    "max_gpu_utilization_pct": null,
+    "policy": "none",
+    "backend": "transformers",
+    "model": "distilgpt2",
+    "max_batch_size": 1,
+    "max_wait_ms": 5.0,
+    "clients": 1,
+    "arrival_rate": 1.0,
+    "prompt_len": 4,
+    "max_new_tokens": 1,
+    "duration_sec": 0.1,
+    "elapsed_sec": 17.90483418101212
+  }
+]
